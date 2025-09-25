@@ -13,7 +13,10 @@ import { DatePipe } from '@angular/common';
 export class App {
   protected readonly title = signal('mood-tracker-app');
   username= 'Mildred';
-  date = new Date();
+  d = new Date();
+
+  constructor(){
+  }
 
 
 }
