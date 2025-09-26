@@ -2,10 +2,13 @@
   <app-header></app-header>
 </header>
 <main>
-  <section class="intro-text">
-    <h3>Hello {{ username }}</h3>
-    <h1>How are you feeling today?</h1>
-    <p class="date">{{ d | date: 'fullDate'}}</p>
+  <section class="intro-container">
+    <div class="intro-text">
+      <h3>Hello, {{ username }}!</h3>
+      <h1>How are you feeling today?</h1>
+      <p class="date">{{ d | date: 'fullDate'}}</p>
+    </div>
+    <button type="button" (click)="displayModal()">Log today's Mood</button>
   </section>
 
   <section class="mood-details">

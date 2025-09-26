@@ -1,0 +1,23 @@
+@use '../../../variables' as *;
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+
+    .logo-text{
+        display: flex;
+        align-items: center;
+        
+        p{
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+    }
+}
+
+.icon{
+    width: 2.5rem;
+}

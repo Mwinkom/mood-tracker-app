@@ -1,0 +1,42 @@
+@use '../variables' as *;
+
+.intro-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+
+        .intro-text{
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+        padding: 2rem 0;
+
+        h3{
+            font-size: 1.4rem;
+            color: $light-blue;
+        }
+
+        p{
+            color: $grey;
+        }
+    }
+
+    button{
+        width: 12rem;
+        font-weight: 550;
+        font-size: 1rem;
+        padding: 0.6rem;
+        color: white;
+        background-color: $deep-blue;
+        border: none;
+        border-radius: 7px;
+        cursor: pointer;
+        transition: background-color ease-in 0.5s;
+
+        &:hover{
+            background-color: $light-blue;
+        }
+    }
+}

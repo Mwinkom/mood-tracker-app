@@ -18,5 +18,8 @@ export class App {
   constructor(){
   }
 
+  displayModal(){
+    console.log('Modal Clicked')
+  }
 
 }
