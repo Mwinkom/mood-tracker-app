@@ -7,5 +7,6 @@ import { Component } from '@angular/core';
   styleUrl: './mood-card.scss'
 })
 export class MoodCard {
-
+  mood = 'Very Happy';
+  moodIcon = 'assets/icons/happy-face.png';
 }

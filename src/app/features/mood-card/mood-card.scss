@@ -1,0 +1,66 @@
+@use '../../../mixins' as *;
+@use '../../../variables' as *;
+
+section {
+  @include div-card;
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  grid-template-rows: auto 1fr auto; 
+  gap: 1rem;
+
+  @include mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    text-align: center;
+  }
+
+  .feeling {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+
+    h5 {
+      font-size: 1.8rem;
+      color: $grey;
+      font-weight: 550;
+    }
+
+    h3 {
+      font-size: 2.3rem;
+      line-height: 2.3rem;
+      font-weight: 600;
+    }
+  }
+
+  .mood-icon {
+    grid-column: 2 / 3;
+    grid-row: 1 / 4; 
+    align-self: center; 
+    justify-self: center;
+    max-width: 80%; 
+  }
+
+  .quote {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4; 
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    @include mobile{
+        align-items: center;
+    }
+
+    img {
+      width: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    p {
+      font-style: italic;
+      font-size: 1rem;
+    }
+  }
+}
