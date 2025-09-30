@@ -1,5 +1,22 @@
 @use '../../../mixins' as *;
+@use '../../../variables' as *;
 
-p{
-    @include div-card
+section{
+    @include div-card;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+
+    .header{
+        display: flex;
+        gap: 0.75rem;
+        font-size: 1.2rem;
+        color: $grey;
+        font-weight: 500;
+    }
+
+    h3{
+        font-size: 2rem;
+    }
 }

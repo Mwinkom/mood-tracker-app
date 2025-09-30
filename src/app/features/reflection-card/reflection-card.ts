@@ -7,5 +7,6 @@ import { Component } from '@angular/core';
   styleUrl: './reflection-card.scss'
 })
 export class ReflectionCard {
-
+  feelings = ['Grateful', 'Optimistic'];
+  journalEntry = 'Woke up early and finally tackled a big project!'
 }

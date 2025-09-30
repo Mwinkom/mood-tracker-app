@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrl: './sleep-card.scss'
 })
 export class SleepCard {
-
+  sleepTime = '9+ hours'
 }
