@@ -1,5 +1,74 @@
 @use '../../../mixins' as *;
+@use '../../../variables' as *;
 
-p{
-    @include div-card
+section{
+    @include div-card;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    justify-content: space-between;
+    
+    .container{
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        
+        h4{
+            font-size: 1.25rem;
+            font-weight: 650;
+
+            span{
+                font-size: 0.94rem;
+                color: $grey;
+                font-weight: 400;
+            }
+        }
+
+        .average{
+            padding: 1.95rem 1.25rem;
+            border-radius: 1.25rem;
+            background-image: url('../../../../public/assets/icons/bg-pattern-averages.svg');
+            background-repeat: no-repeat;
+            background-position: right -190px center;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+
+            .title{
+                display: flex;
+                gap: 1rem;
+
+                svg{
+                    width: 24px;
+                }
+
+                p{
+                    font-size: 1.5rem;
+                    font-weight: 600;
+                }
+            }
+
+            .details{
+                display: flex;
+                gap: 0.68rem;
+
+                p{
+                    font-size: 15px;
+                }
+            }
+        }
+
+        #average-mood{
+            background-color: $accent-blue;
+        }
+
+        #average-sleep{
+            background-color: $accent-purple;
+            color: white;
+
+            .details p{
+                color: rgb(255, 255, 255, 0.7);
+            }
+        }
+    }
 }
